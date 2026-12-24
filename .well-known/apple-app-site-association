@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["6HY8B2XHCV.com.whatsforlunch.app"],
+        "components": [{ "/": "/join" }, { "/": "/join/*" }]
+      }
+    ]
+  }
+}
