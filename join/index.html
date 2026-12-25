@@ -69,9 +69,9 @@ if (code) {
 }
 $('get').hidden = !STORE_LIVE || android;
 $('note').textContent = !code ? ''
-  : android ? 'Lunch\'d comes to Android on January 19. Keep this code for then.'
-  : !STORE_LIVE ? (apple ? 'Don\'t have the app yet? Lunch\'d comes to iPhone on December 30. Keep this link and open it again then.'
-      : 'Open this link on your iPhone. Lunch\'d comes to iPhone on December 30.')
+  : android ? 'Lunch\'d is coming soon to Android. Keep this code for then.'
+  : !STORE_LIVE ? (apple ? 'Don\'t have the app yet? Lunch\'d is coming soon to iPhone. Keep this link and open it again then.'
+      : 'Open this link on your iPhone. Lunch\'d is coming soon to iPhone.')
   : apple ? 'New here? Get the app, then come back to this page and tap Open Lunch\'d.'
   : 'Open this link on your iPhone to join.';
 </script>
